@@ -1,0 +1,213 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Best Fudge Ever</title>
+<meta name="claude:search" content="Three-page brand site for Best Fudge Ever, a fudge business in South Africa with free delivery to your place of work. Navy and orange palette, floating real fudge bundles, scroll reveals and slab-wipe transitions. Pages: Home, Flavours, Order. No shop checkout.">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--ch:#1d1f5c;--cho:#2d3088;--cream:#fbeedd;--cara:#f0963a;--rose:#fbeedd;--ink:#14153f;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--ch:#1d1f5c;--cho:#2d3088;--cream:#fbeedd;--cara:#f0963a;--rose:#fbeedd;--ink:#14153f}}
+:root[data-theme="dark"]{--ch:#1d1f5c;--cream:#fbeedd}
+html{scroll-padding-top:env(safe-area-inset-top,0px);height:100%}
+*{box-sizing:border-box;margin:0}
+body{background:var(--ch);color:var(--cream);font:400 16px/1.55 Inter,system-ui,sans-serif;overflow-x:hidden;min-height:100%}
+h1,h2,h3,.d{font-family:Anton,Impact,'Arial Narrow',sans-serif;text-transform:uppercase;font-weight:400;line-height:.95}
+#gl{position:fixed;inset:0;width:100%;height:100%;z-index:0;pointer-events:none}
+body::after{content:"";position:fixed;inset:0;z-index:60;pointer-events:none;opacity:.06;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence baseFrequency='.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)'/%3E%3C/svg%3E")}
+nav{position:fixed;z-index:50;top:max(14px,env(safe-area-inset-top,0px));left:14px;right:14px;display:flex;justify-content:space-between;align-items:center;padding:10px 12px 10px 22px;border-radius:99px;background:#14153fee}
+nav b{white-space:nowrap;font:400 24px Anton,sans-serif;letter-spacing:.04em}nav b i{color:var(--cara);font-style:normal}
+nav div{display:flex;gap:4px}
+nav a{color:var(--cream);text-decoration:none;font:400 13px Anton,sans-serif;letter-spacing:.08em;text-transform:uppercase;padding:9px 16px;border-radius:99px}
+nav a.on{background:var(--cara);color:var(--ink)}
+.pg{display:none;position:relative;z-index:2}.pg.on{display:block}
+.pill{display:inline-block;background:var(--cara);color:var(--ink);font:400 15px Anton,sans-serif;letter-spacing:.08em;text-transform:uppercase;padding:16px 34px;border:0;border-radius:99px;cursor:pointer;text-decoration:none;transition:transform .25s}
+.pill:hover{transform:translateY(-3px) rotate(-2deg)}
+.tag{display:inline-block;background:var(--cara);color:var(--ink);padding:.02em .22em;transform:rotate(-3deg)}
+.tag.r{background:var(--rose)}
+.hero{min-height:100svh;display:flex;flex-direction:column;justify-content:center;padding:120px 6vw 60px}
+.hero h1{font-size:clamp(84px,24vw,340px);letter-spacing:-.01em}
+.hero h1 span{display:inline-block;animation:up .9s cubic-bezier(.2,.8,.2,1) both}
+@keyframes up{from{transform:translateY(110%) rotate(8deg);opacity:0}}
+.hero p{max-width:440px;margin:24px 0 32px;color:#ecd9c0;font-size:18px}
+.sec{padding:16vh 6vw;position:relative}
+.sec.cream{background:var(--cream);color:var(--ink);border-radius:36px;margin:0 8px}
+.sec.cara{background:var(--cara);color:var(--ink);border-radius:36px;margin:0 8px}
+.stmt{font-size:clamp(38px,8vw,120px);max-width:1200px}
+.stmt .w{display:inline-block;opacity:.18;margin-right:.22em;transition:opacity .5s,transform .5s}
+.stmt .w.in{opacity:1}
+.marq{background:var(--cara);color:var(--ink);overflow:hidden;white-space:nowrap;padding:14px 0;font:400 30px Anton,sans-serif;text-transform:uppercase;transform:rotate(-2deg);margin:0 -20px;position:relative;z-index:3}
+.marq div{display:inline-block;animation:m 24s linear infinite}@keyframes m{to{transform:translateX(-50%)}}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px;margin-top:50px}
+.card{background:var(--ch);color:var(--cream);border-radius:28px;padding:30px;min-height:260px;display:flex;flex-direction:column;justify-content:flex-end;transition:transform .4s;position:relative;overflow:hidden}
+.card:hover{transform:translateY(-8px) rotate(-1deg)}
+.card h3{font-size:44px;margin-bottom:10px}.card p{opacity:.8}
+.card em{position:absolute;top:22px;left:26px;font:400 70px Anton;color:var(--cara);font-style:normal}
+.rv{opacity:0;transform:translateY(50px);transition:all .8s cubic-bezier(.2,.8,.2,1)}.rv.in{opacity:1;transform:none}
+h2.big{font-size:clamp(48px,10vw,150px)}
+.fl{display:flex;gap:22px;padding:0 6vw;perspective:900px;will-change:transform}
+.fk{flex:0 0 min(78vw,380px);border-radius:28px;padding:22px;color:#fff;aspect-ratio:4/5;display:flex;flex-direction:column;justify-content:flex-end;position:relative;overflow:hidden;transition:transform .15s;transform-style:preserve-3d}
+body::before{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;background:radial-gradient(60vw 60vw at 88% 8%,#3a3dbd55,transparent 60%),radial-gradient(50vw 50vw at 0% 72%,#f0963a22,transparent 60%)}
+#home .hero{background:radial-gradient(55vw 55vw at 72% 75%,#f0963a40,transparent 65%)}
+.sec>*,footer>*{position:relative;z-index:2}footer{position:relative;overflow:hidden}
+.fx{position:absolute!important;z-index:1!important;pointer-events:none;will-change:transform}
+.fx img{width:100%;display:block}.hero .fx img{animation:fxf 8s ease-in-out infinite}
+@keyframes fxf{0%,100%{transform:translateY(0) rotate(0)}50%{transform:translateY(-18px) rotate(3deg)}}
+.fk .blk{position:absolute;top:12%;left:50%;width:56%;transform:translateX(-50%) rotate(-7deg) translateZ(50px);animation:fl 5s ease-in-out infinite}
+.hero{position:relative;overflow:hidden}.hero>*{position:relative;z-index:2}
+.shotw{position:relative;max-width:520px;margin-left:auto;width:100%}
+.shot{position:relative;aspect-ratio:4/5;border-radius:999px 999px 44px 44px;overflow:hidden;box-shadow:0 50px 90px -30px #000c}
+.shot img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transform:scale(1.14);will-change:transform}
+.shot::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,#0000 52%,#14153fd9)}
+.chip{position:absolute;z-index:2;left:20px;right:20px;bottom:22px;display:flex;align-items:center;gap:10px;padding:14px 18px;border-radius:99px;background:#ffffff26;border:1px solid #ffffff45;color:#fff;font:600 14px Inter,sans-serif}.chip i{width:10px;height:10px;border-radius:50%;background:var(--cara);flex:none}
+.badge{position:absolute;right:-10px;top:10%;width:112px;height:112px;border-radius:50%;background:var(--cara);animation:spin 16s linear infinite;z-index:3}@keyframes spin{to{transform:rotate(360deg)}}
+.rings{display:flex;flex-wrap:wrap;gap:16px;margin-top:16px}.ring{flex:1 1 200px;background:#ffffffd9;border:1px solid #fff;border-radius:28px;padding:26px;text-align:center;box-shadow:0 20px 40px -15px #14153f33}
+.ring svg{width:110px;height:110px;transform:rotate(-90deg)}.ring circle{fill:none;stroke-width:9;stroke-linecap:round}.ring .bg{stroke:#14153f18}.ring .fg{stroke:var(--cho);stroke-dasharray:264;stroke-dashoffset:264;transition:stroke-dashoffset 1.8s cubic-bezier(.2,.8,.2,1)}.ring.in .fg{stroke-dashoffset:calc(264px*(1 - var(--v)))}
+.ring{color:var(--ink);text-decoration:none;display:block}.ring b{display:block;font:400 36px Anton;margin-top:8px}.ring span{opacity:.7}
+.fk:nth-child(even) .blk{animation-delay:-2s}@keyframes fl{50%{transform:translateX(-50%) translateY(-16px) rotate(4deg) translateZ(50px)}}
+.fk h3{font-size:42px;position:relative;transform:translateZ(30px)}.fk small{opacity:.85;position:relative}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:40px}
+.info div{border-top:2px solid #14153f33;padding:16px 0;display:flex;justify-content:space-between;font-size:18px}
+form{display:grid;gap:12px;margin-top:20px}
+input,textarea,select{padding:16px 22px;border-radius:24px;border:2px solid #14153f44;background:#fff6;color:var(--ink);font:inherit}
+footer{padding:12vh 6vw 50px;text-align:center;position:relative;z-index:2}
+footer h2{font-size:clamp(40px,11vw,170px);color:var(--cara)}footer small{opacity:.6}
+#wipe{position:fixed;inset:0;z-index:70;display:flex;pointer-events:none}
+#wipe i{flex:1;background:var(--cara);transform:translateY(101%);transition:transform .5s cubic-bezier(.7,0,.2,1)}
+#wipe i:nth-child(even){background:var(--cho)}
+#wipe.go i{transform:none}
+#ld{position:fixed;inset:0;z-index:90;background:var(--cara);display:flex;justify-content:center;align-items:center;gap:.04em;font:400 clamp(90px,30vw,260px) Anton,sans-serif;color:var(--ink);transition:transform .8s cubic-bezier(.7,0,.2,1)}#ld span{animation:bn .7s cubic-bezier(.3,1.6,.5,1) both}#ld span:nth-child(2){animation-delay:.1s}#ld span:nth-child(3){animation-delay:.2s}#ld span:nth-child(4){animation-delay:.3s}@keyframes bn{from{transform:translateY(120%) rotate(12deg)}}#ld.out{transform:translateY(-101%)}
+#cu{position:fixed;left:-17px;top:-17px;width:34px;height:34px;border-radius:50%;background:var(--cara);z-index:95;pointer-events:none;transition:width .2s,height .2s}
+@media(hover:none){#cu{display:none}}
+.sec.cream,.sec.cara{margin-top:-34px;position:relative;z-index:4;box-shadow:0 -20px 50px #0004}
+#hs{height:320vh;position:relative;background:var(--cream);color:var(--ink);margin:-34px 8px 0;border-radius:36px;z-index:4}.pin{position:sticky;top:0;height:100svh;display:flex;align-items:center;overflow:hidden;border-radius:36px}
+@media(max-width:760px){.two{grid-template-columns:1fr}nav a{padding:8px 11px;font-size:12px}nav b{font-size:14px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+
+/* Responsive hero sizing: phone first, then desktop */
+@media(max-width:760px){
+ .hero{min-height:auto;padding:112px 6vw 72vw}
+ .hero>.fx:nth-child(1){width:70vw!important;right:-14vw!important;top:auto!important;bottom:0!important}
+ .hero>.fx:nth-child(2){width:30vw!important;left:-6vw!important;bottom:-1vh!important}
+ .hero>.fx:nth-child(3){width:18vw!important;right:6vw!important;top:11vh!important}
+ .hero h1{font-size:clamp(72px,22vw,140px)}
+ .hero p{font-size:17px;margin:20px 0 26px}
+ .hero>div:last-of-type{display:flex;flex-wrap:wrap;gap:12px}
+ .hero>div:last-of-type .pill{padding:14px 24px;font-size:14px}
+ .sec{padding:12vh 6vw}
+ .stmt{font-size:clamp(32px,9vw,64px)}
+ h2.big{font-size:clamp(40px,11vw,72px)}
+ .card h3{font-size:36px}
+}
+@media(min-width:761px){
+ .hero h1{font-size:clamp(96px,15vw,250px)}
+ .hero>.fx:nth-child(1){width:min(38vw,600px)!important;right:2vw!important;bottom:4vh!important}
+ .hero>.fx:nth-child(3){width:min(12vw,170px)!important}
+ .hero p{font-size:19px}
+}
+
+/* Phone header and hero fit-to-screen fixes */
+@media(max-width:600px){
+ nav{left:10px;right:10px;padding:8px 8px 8px 14px;min-width:0}
+ nav b{font-size:13px;letter-spacing:.02em;flex:0 1 auto;min-width:0;overflow:hidden;text-overflow:ellipsis}
+ nav div{gap:2px;flex:none}
+ nav a{font-size:11px;padding:7px 8px;letter-spacing:.04em}
+ .hero>.fx:nth-child(1){width:60vw!important;right:-4vw!important;bottom:2vh!important}
+ .hero{padding-bottom:64vw}
+}
+
+/* Stop sideways scrolling on phones: clip decorative overflow */
+html,body{overflow-x:hidden;overflow-x:clip;max-width:100%}
+.pg,.sec,#hs{overflow-x:clip}
+.marq{margin:0!important;width:100%}
+@media(max-width:600px){
+ nav{width:auto;max-width:calc(100vw - 20px)}
+}
+
+/* Smoother scrolling on touch devices: drop heavy fixed layers and idle floats */
+@media(hover:none){body::before,body::after{display:none}.fx{will-change:auto}.hero .fx img{animation:none}}
+
+/* Flavour pictures sized to leave room for the name */
+@media(max-width:600px){.fk .blk{width:50%;top:10%}.fk h3{font-size:34px}}
+</style></head><body>
+<div id="ld"><span>F</span><span>U</span><span>D</span><span>G</span><span>E</span></div><div id="cu"></div>
+<nav><b>BEST FUDGE <i>EVER</i></b><div><a href="#home" data-r="home">Home</a><a href="#flavours" data-r="flavours">Flavours</a><a href="#visit" data-r="visit">Order</a></div></nav>
+<div id="wipe"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+
+<main>
+<section class="pg" id="home">
+ <div class="hero"><div class="fx" style="right:-6vw;bottom:2vh;width:clamp(280px,58vw,760px)" data-s="0.05" data-r="-4" data-t="0.01" data-m="-30"><img data-i="choc" alt="" decoding="async"></div><div class="fx" style="left:-4vw;bottom:-6vh;width:clamp(150px,26vw,340px)" data-s="0.18" data-r="12" data-t="0.04" data-m="50"><img data-i="pileb" alt="" decoding="async"></div><div class="fx" style="right:10vw;top:14vh;width:clamp(80px,13vw,170px)" data-s="0.1" data-r="25" data-t="0.05" data-m="20"><img data-i="cutb" alt="" decoding="async"></div><h1><span>Best</span><br><span style="animation-delay:.12s" class="tag">Fudge</span><br><span style="animation-delay:.24s">Ever</span></h1>
+ <p>Soft, golden, melt-in-your-mouth fudge. Free delivery to your place of work.</p>
+ <div><a class="pill" href="#flavours">See the flavours</a> <a class="pill" href="#visit" style="background:var(--cream)">Order now</a></div></div>
+ <div class="marq"><div id="mq"></div></div>
+ <div class="sec"><div class="fx" style="left:-8vw;bottom:-6vh;width:clamp(180px,32vw,430px)" data-s="0.1" data-r="10" data-t="0.03" data-m="20"><img data-i="choc" alt="" decoding="async"></div><div class="fx" style="right:-4vw;top:-4vh;width:clamp(140px,24vw,320px)" data-s="0.15" data-r="-14" data-t="0.04" data-m="-30"><img data-i="pileb" alt="" decoding="async"></div><h2 class="d stmt" id="st">Soft. Golden. Delivered free to your place of work. For people who say <span class="tag">just one</span> and mean it.</h2></div>
+<div class="sec"><div class="fx" style="right:-5vw;bottom:-8vh;width:clamp(120px,18vw,240px)" data-s="0.12" data-r="20" data-t="0.05" data-m="30"><img data-i="pile" alt="" decoding="async"></div><div class="two" style="align-items:center"><div><h2 class="d big rv">Soft <span class="tag">squares</span> of pure fudge</h2><p class="rv" style="margin-top:22px;max-width:420px;color:#e3e4ff;font-size:18px">Thick golden pieces that melt in your mouth. Pick a flavour, call us, and we deliver it free to your place of work.</p><p class="rv" style="margin-top:26px"><a class="pill" href="#visit">Order now</a></p></div><div class="shotw rv"><div class="shot"><img id="ph" alt="Stack of golden fudge squares" decoding="async"><div class="chip"><i></i>Free delivery to your place of work</div></div><svg class="badge" viewBox="0 0 120 120"><defs><path id="bc" d="M60,60 m-42,0 a42,42 0 1,1 84,0 a42,42 0 1,1 -84,0"/></defs><text font-family="Anton,Impact,sans-serif" font-size="14" fill="#14153f"><textPath href="#bc" textLength="256" lengthAdjust="spacing">BEST FUDGE EVER • FREE DELIVERY • </textPath></text></svg></div></div></div>
+ <div class="sec cream"><div class="fx" style="right:-6vw;top:-10vh;width:clamp(160px,28vw,380px)" data-s="0.08" data-r="-8" data-t="0.03" data-m="-20"><img data-i="choc" alt="" decoding="async"></div><h2 class="d big rv">Why it <span class="tag r">wins</span></h2>
+ <div class="cards">
+  <div class="card rv"><em>01</em><h3>Free delivery</h3><p>We bring it straight to your place of work. No fees.</p></div>
+  <div class="card rv"><em>02</em><h3>Thick golden pieces</h3><p>Soft, rich fudge cut into chunky squares.</p></div>
+  <div class="card rv"><em>03</em><h3>Order direct</h3><p>Call or email and your fudge is on its way.</p></div>
+ </div><div class="rings"><a class="ring rv" href="tel:0114855726"><b>011 485 5726</b><span>Call</span></a><a class="ring rv" href="tel:0721722188"><b>072 172 2188</b><span>Mobile</span></a><a class="ring rv" href="mailto:samuels.gavin@ymail.com"><b style="font-size:20px;word-break:break-all">samuels.gavin@ymail.com</b><span>Email</span></a></div></div>
+</section>
+
+<section class="pg" id="flavours">
+ <div class="hero" style="min-height:70svh"><div class="fx" style="right:-4vw;bottom:2vh;width:clamp(240px,46vw,620px)" data-s="0.06" data-r="6" data-t="0.01" data-m="-30"><img data-i="choc" alt="" decoding="async"></div><div class="fx" style="right:44vw;top:18vh;width:clamp(90px,15vw,200px)" data-s="0.14" data-r="-20" data-t="0.05" data-m="30"><img data-i="pileb" alt="" decoding="async"></div><h1><span>Pick</span><br><span class="tag" style="animation-delay:.12s">Yours</span></h1>
+ <p>Six flavours. One golden rule: you will want another piece.</p></div>
+ <div id="hs"><div class="pin"><div class="fl" id="fl"></div></div></div>
+ <div class="sec"><div class="fx" style="right:-6vw;bottom:-8vh;width:clamp(180px,32vw,420px)" data-s="0.1" data-r="8" data-t="0.03" data-m="-20"><img data-i="pile" alt="" decoding="async"></div><h2 class="d stmt" id="st2">Next batch <span class="tag r">loading</span> your favourite flavour might be next.</h2></div>
+</section>
+
+<section class="pg" id="visit">
+ <div class="hero" style="min-height:70svh"><div class="fx" style="right:-4vw;bottom:2vh;width:clamp(240px,46vw,600px)" data-s="0.06" data-r="-6" data-t="0.01" data-m="-30"><img data-i="pile" alt="" decoding="async"></div><div class="fx" style="right:48vw;top:16vh;width:clamp(90px,16vw,210px)" data-s="0.14" data-r="18" data-t="0.05" data-m="30"><img data-i="chocb" alt="" decoding="async"></div><h1><span>Get</span><br><span class="tag" style="animation-delay:.12s">Fudge</span></h1>
+ <p>Free delivery to your place of work. Call, email or send an enquiry.</p></div>
+ <div class="sec cara"><div class="fx" style="right:-5vw;bottom:-10vh;width:clamp(140px,24vw,320px)" data-s="0.1" data-r="-10" data-t="0.03" data-m="-20"><img data-i="choc" alt="" decoding="async"></div><div class="two">
+  <div><h2 class="d big">Order <br>direct</h2>
+  <div class="info" style="margin-top:30px"><div><span>Delivery</span><b>Free to your work</b></div><div><span>Phone</span><b>011 485 5726</b></div><div><span>Mobile</span><b>072 172 2188</b></div><div><span>Email</span><b style="font-size:15px">samuels.gavin@ymail.com</b></div></div>
+  <p style="margin-top:24px"><a class="pill" href="tel:0721722188" style="background:var(--ink);color:var(--cream)">Call now</a></p></div>
+  <div><h3 class="d" style="font-size:48px">Say hello</h3>
+  <form onsubmit="event.preventDefault();sendEnq(this)">
+   <input placeholder="Your name" required><input type="email" placeholder="Email" required>
+   <select><option>Order for my workplace</option><option>Gifting and events</option><option>Just saying hi</option></select>
+   <textarea rows="4" placeholder="Tell us more"></textarea><button class="pill">Send</button></form></div>
+ </div></div>
+</section>
+</main>
+<footer><div class="fx" style="right:-4vw;bottom:-5vh;width:clamp(160px,26vw,360px)" data-s="0.06" data-r="8" data-t="0.02" data-m="-20"><img data-i="pile" alt="" decoding="async"></div><div class="fx" style="left:-4vw;bottom:-6vh;width:clamp(140px,22vw,300px)" data-s="0.06" data-r="-8" data-t="0.02" data-m="20"><img data-i="chocb" alt="" decoding="async"></div><h2 class="d">Best Fudge Ever</h2><small>Free delivery to your place of work. 011 485 5726</small></footer>
+
+<script>
+(function(){
+var $=function(s){return document.querySelector(s)},$$=function(s){return[].slice.call(document.querySelectorAll(s))};
+var A={},PHB=null,IM={};
+function U(b,t){var x=atob(b),n=x.length,u=new Uint8Array(n);while(n--)u[n]=x.charCodeAt(n);return URL.createObjectURL(new Blob([u],{type:t}))}
+['choc','chocb','pile','pileb','cut','cutb','c0','c1','c2','c3','c4','c5'].forEach(function(k){IM[k]='assets/img/'+k+'.webp'});IM.ph='assets/img/ph.webp';
+var F=[["Classic Caramel","Golden, soft, melt-in-the-mouth","","","#2d3088","#fff","c0"],["Salted Caramel","Burnt sugar, sea salt","","","#1d1f5c","#fff","c1"],["Vanilla Bean","Speckled, buttery","","","#f0963a","#14153f","c2"],["Dark Chocolate","Bitter-sweet, rich","","","#ffc27a","#14153f","c3"],["Maple Walnut","Crunch meets syrup","","","#2d3088","#fff","c4"],["Peanut Butter","Thick, salty, silly","","","#14153f","#fff","c5"]];
+$('#mq').innerHTML=new Array(10).join('Best Fudge Ever ✦ Free delivery to your work ✦ ');
+$('#fl').innerHTML=F.map(function(f){return'<div class="fk rv" style="background:'+f[4]+';color:'+f[5]+'"><img class="blk" alt="" src="'+IM[f[6]]+'" decoding="async"><h3>'+f[0]+'</h3><small>'+f[1]+'</small></div>'}).join('');
+function shade(h,a){var n=parseInt(h.slice(1),16),r=n>>16,g=n>>8&255,b=n&255;[r,g,b]=[r,g,b].map(function(v){return Math.max(0,Math.min(255,Math.round(v*(1+a))))});return'rgb('+r+','+g+','+b+')'}
+['st','st2'].forEach(function(id){var e=$('#'+id);if(!e)return;var o=[];[].slice.call(e.childNodes).forEach(function(n){if(n.nodeType==3){n.textContent.trim().split(/\s+/).forEach(function(w){var s=document.createElement('span');s.className='w';s.textContent=w;o.push(s)})}else{n.classList.add('w');o.push(n)}});e.innerHTML='';o.forEach(function(s){e.appendChild(s);e.appendChild(document.createTextNode(' '))})});
+$$('img[data-i]').forEach(function(i){i.src=IM[i.dataset.i]});$('#ph').src=IM.ph;
+var io=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting)x.target.classList.add('in')})},{threshold:.2});
+function watch(){$$('.rv,.w').forEach(function(e){io.observe(e)})}
+// tilt
+$$('.fk').forEach(function(c){c.addEventListener('mousemove',function(e){var r=c.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;c.style.transform='rotateY('+x*14+'deg) rotateX('+-y*14+'deg)'});c.addEventListener('mouseleave',function(){c.style.transform=''})});
+// routing
+var pal={home:['#2d3088','#f0963a','#fbeedd','#fbeedd'],flavours:['#4a2314','#c98a2b','#efd9a8','#fbeedd'],visit:['#1d1f5c','#8a4a2a','#fbeedd','#2d3088']},cur='home';
+var bg={home:'#1d1f5c',flavours:'#14153f',visit:'#1d1f5c'};
+function show(r){if(!pal[r])r='home';$$('.pg').forEach(function(p){p.classList.toggle('on',p.id==r)});$$('nav a').forEach(function(a){a.classList.toggle('on',a.dataset.r==r)});document.body.style.backgroundColor=bg[r];cur=r;window.scrollTo(0,0);watch();tint()}
+function route(){var r=location.hash.slice(1)||'home';if(r==cur&&$('#'+r).classList.contains('on'))return;var w=$('#wipe');w.classList.add('go');setTimeout(function(){show(r);setTimeout(function(){w.classList.remove('go')},120)},650)}
+window.addEventListener('hashchange',route);
+// fx
+var FX=$$('.fx'),mxv=0,tk=0,H=innerHeight;
+function meas(){H=innerHeight;FX.forEach(function(e){var p=e.parentNode;if(!p.offsetHeight){e._m=null;return}var r=p.getBoundingClientRect();e._m=r.top+scrollY+r.height/2})}
+function fx(){tk=0;var sy=scrollY,hs=$('#hs'),fl=$('#fl'),ph=$('#ph'),a=hs&&hs.offsetHeight?hs.getBoundingClientRect():0,b=ph&&ph.offsetHeight?ph.parentNode.getBoundingClientRect():0;
+FX.forEach(function(e){if(e._m==null)return;var c=e._m-sy-H/2;if(c>H*1.5||c<-H*1.5)return;var d=e.dataset;e.style.transform='translate3d('+(mxv*(+d.m||0)).toFixed(1)+'px,'+(c*(+d.s||.1)).toFixed(1)+'px,0) rotate('+((+d.r||0)+c*(+d.t||.02)).toFixed(2)+'deg)'});
+if(a){var p=Math.max(0,Math.min(1,-a.top/(a.height-H)));fl.style.transform='translate3d('+(-p*(fl.scrollWidth-innerWidth+40))+'px,0,0)'}
+if(b){var y=(b.top+b.height/2-H/2)/H;ph.style.transform='scale(1.14) translate3d(0,'+(y*-40).toFixed(1)+'px,0)'}}
+function qfx(){if(!tk)tk=requestAnimationFrame(fx)}
+function tint(){meas();qfx()}
+addEventListener('scroll',qfx,{passive:true});
+addEventListener('resize',tint);addEventListener('load',tint);if(document.fonts&&document.fonts.ready)document.fonts.ready.then(tint);
+addEventListener('mousemove',function(e){mxv=e.clientX/innerWidth-.5;$('#cu').style.transform='translate('+e.clientX+'px,'+e.clientY+'px)';qfx()},{passive:true});
+window.sendEnq=function(f){var i=f.elements,b='Name: '+i[0].value+'\nEmail: '+i[1].value+'\nType: '+i[2].value+'\n\n'+i[3].value;window.open('mailto:samuels.gavin@ymail.com?subject='+encodeURIComponent('Fudge enquiry')+'&body='+encodeURIComponent(b));f.innerHTML='<h3 class=d style="font-size:34px">Opening your email app. Or call 011 485 5726.</h3>'};
+show((location.hash.slice(1))||'home');setTimeout(function(){$('#ld').classList.add('out')},1500);
+})();
+</script></body></html>

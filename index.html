@@ -114,6 +114,14 @@ footer h2{font-size:clamp(40px,11vw,170px);color:var(--cara)}footer small{opacit
  .hero>.fx:nth-child(1){width:60vw!important;right:-4vw!important;bottom:2vh!important}
  .hero{padding-bottom:64vw}
 }
+
+/* Stop sideways scrolling on phones: clip decorative overflow */
+html,body{overflow-x:hidden;overflow-x:clip;max-width:100%}
+.pg,.sec,#hs{overflow-x:hidden;overflow-x:clip}
+.marq{margin:0!important;width:100%}
+@media(max-width:600px){
+ nav{width:auto;max-width:calc(100vw - 20px)}
+}
 </style></head><body>
 <div id="ld"><span>F</span><span>U</span><span>D</span><span>G</span><span>E</span></div><div id="cu"></div>
 <nav><b>BEST FUDGE <i>EVER</i></b><div><a href="#home" data-r="home">Home</a><a href="#flavours" data-r="flavours">Flavours</a><a href="#visit" data-r="visit">Order</a></div></nav>

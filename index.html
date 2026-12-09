@@ -81,7 +81,7 @@ footer h2{font-size:clamp(40px,11vw,170px);color:var(--cara)}footer small{opacit
 .sec.cream,.sec.cara{margin-top:-34px;position:relative;z-index:4;box-shadow:0 -20px 50px #0004}
 #hs{height:320vh;position:relative;background:var(--cream);color:var(--ink);margin:-34px 8px 0;border-radius:36px;z-index:4}.pin{position:sticky;top:0;height:100svh;display:flex;align-items:center;overflow:hidden;border-radius:36px}
 @media(max-width:760px){.two{grid-template-columns:1fr}nav a{padding:8px 11px;font-size:12px}nav b{font-size:14px}}
-@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+@media(prefers-reduced-motion:reduce){.marq div,.fk .blk,.badge,.hero .fx img{animation:none!important}}
 
 /* Responsive hero sizing: phone first, then desktop */
 @media(max-width:760px){
@@ -123,8 +123,8 @@ html,body{overflow-x:hidden;overflow-x:clip;max-width:100%}
  nav{width:auto;max-width:calc(100vw - 20px)}
 }
 
-/* Smoother scrolling on touch devices: drop heavy fixed layers and idle floats */
-@media(hover:none){body::before,body::after{display:none}.fx{will-change:auto}.hero .fx img{animation:none}}
+/* Touch devices: grain overlay off; glow and hero floats stay on */
+@media(hover:none){body::after{display:none}}
 
 /* Flavour pictures sized to leave room for the name */
 @media(max-width:600px){.fk .blk{width:50%;top:10%}.fk h3{font-size:34px}}
